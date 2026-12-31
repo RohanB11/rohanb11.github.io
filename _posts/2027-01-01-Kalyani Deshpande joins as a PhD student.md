@@ -1,0 +1,1 @@
+Kalyani obtained her Bachelors in Biochemistry from Ruia College in Mumbai and Masters in Biochemistry from MS University of Baroda. During her Masters, she researched polyubiquitination in C. albicans. At UNT, Kalyani's research focuses on the physiology of bacteria and fungi.
