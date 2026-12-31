@@ -19,6 +19,9 @@ people:
     url: 'https://scholar.google.com/citations?user=-UC9vYoAAAAJ&hl=en'
 
   - header: Students
+  - name: 'Kalyani Deshpande'
+    title: 'PhD student'
+    
   - name: 'Gia Thanh Nguyen'
     title: 'Undergraduate student'
 
