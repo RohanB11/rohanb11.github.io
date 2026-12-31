@@ -1,1 +1,1 @@
-Rohan presents our work on stationary phase protein production at Auburn University. 
+Kalyani completed her Bachelors in Biochemistry at Ruia College, Mumbai. She then obtained her Masters in Biochemistry from MS University, Baroda, where she investigated polyubiquitinylation associated phenotypes in candida. At UNT, her PhD research focuses on the quantitative physiology of bacteria and fungi.
